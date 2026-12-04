@@ -1,0 +1,1 @@
+# Intelligent-Text-Extraction-and-Multimodal-Retrieval-using-OCR-and-CLIP
